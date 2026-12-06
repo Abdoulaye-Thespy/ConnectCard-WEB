@@ -95,13 +95,14 @@ export const fr = {
   services: {
     title: "Des cartes, et tout un écosystème autour",
     intro: "Choisissez les cartes seules, ou ajoutez les outils qui simplifient la gestion de votre organisation. Chaque option se configure selon vos besoins et votre matériel.",
-    site: { name: "Site web", text: "Un site vitrine ou complet, relié aux profils de vos cartes." },
-    email: { name: "E-mail professionnel", text: "Des adresses e-mail à votre nom de domaine pour votre équipe." },
-    maintenance: { name: "Maintenance et mise à jour", text: "Un accompagnement pour garder votre site et vos profils à jour." },
+    management: { name: "Application web de gestion des cartes", text: "Gérez en interne les cartes, profils, équipes et statuts depuis un espace central. L’application peut aussi accueillir le site web de votre organisation et relier les adresses e-mail professionnelles de votre équipe." },
+    email: { name: "E-mail professionnel", text: "Créez des adresses e-mail à votre nom de domaine pour votre équipe, avec une configuration adaptée à votre organisation." },
+    maintenance: { name: "Maintenance et mise à jour", text: "Un accompagnement pour maintenir à jour l’application, le site web et les profils de vos cartes." },
     crm: { name: "Intégration CRM", text: "Reliez les profils et les contacts recueillis à votre CRM, selon les outils utilisés par votre équipe." },
     ai: { name: "Agent IA", text: "Un assistant configuré pour répondre aux demandes courantes et orienter vos contacts selon votre activité." },
-    management: { name: "Gestion interne des cartes", text: "Centralisez les cartes, les profils et les statuts de vos collaborateurs ou membres depuis un espace de gestion." },
     access: { name: "Contrôle d’accès", text: "Utilisez une carte professionnelle ou une carte de visite comme support d’accès, après validation de compatibilité avec vos lecteurs et votre système." },
+    customFeatures: { name: "Fonctionnalités sur mesure", text: "L’application peut évoluer avec votre organisation : nous pouvons étudier et ajouter des fonctionnalités selon vos besoins, vos méthodes de travail et les règles de gestion de vos cartes. Chaque ajout est défini avec vous et fait l’objet d’un devis." },
+
     delivery: {
       title: "Deux façons de vous équiper",
       individualTitle: "Vendre ou distribuer les cartes",
@@ -112,7 +113,7 @@ export const fr = {
     more: "Les services complémentaires sont des options : choisissez seulement ceux dont vous avez besoin. Disponibilité et compatibilité à confirmer lors du devis.",
     cta: "Demander un devis",
     addonLabel: "Options complémentaires",
-    addons: ["Intégration CRM", "Agent IA", "Gestion interne", "Contrôle d’accès*"],
+    addons: ["Intégration CRM", "Agent IA", "Application web", "Contrôle d’accès*"],
     accessNote: "* Le contrôle d’accès est une option à valider selon le lecteur et l’installation en place.",
   },
 

@@ -2,13 +2,13 @@ import { fr } from "../connectcard-content";
 import { WhatsAppLink } from "./whatsapp-link";
 
 const services = [
-  fr.services.site,
+  fr.services.management,
   fr.services.email,
   fr.services.maintenance,
   fr.services.crm,
   fr.services.ai,
-  fr.services.management,
   fr.services.access,
+  fr.services.customFeatures,
 ];
 
 export function ServicesPage() {
