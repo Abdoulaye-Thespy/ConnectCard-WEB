@@ -29,8 +29,13 @@ export const fr = {
   },
 
   profile: {
-    video: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/connectcard_hero_1080p_muted-GNdRhJzqYEaGPkG5PKqtfLblwGeSjx.mp4",
-    heroVideoLabel: "Démonstration vidéo de la carte ConnectCard",
+    videoChoicesLabel: "Choisir un type de carte à voir dans la vidéo",
+    videos: [
+      { label: "Carte de visite", src: "/videos/connectcard-visite.mp4", ariaLabel: "Vidéo de démonstration de la carte de visite ConnectCard" },
+      { label: "Carte professionnelle", src: "/videos/connectcard-professionnelle.mp4", ariaLabel: "Vidéo de démonstration de la carte professionnelle ConnectCard" },
+      { label: "Carte de membre", src: "/videos/connectcard-membre.mp4", ariaLabel: "Vidéo de démonstration de la carte de membre ConnectCard" },
+      { label: "Carte étudiante", src: "/videos/connectcard-etudiante.mp4", ariaLabel: "Vidéo de démonstration de la carte étudiante ConnectCard" },
+    ],
   },
 
 
