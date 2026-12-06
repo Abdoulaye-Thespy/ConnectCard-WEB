@@ -4,7 +4,15 @@ import { HeroCardPreview } from "./hero-card-preview";
 import { CardsGrid } from "./cards-grid";
 import { WhatsAppLink } from "./whatsapp-link";
 
-const services = [fr.services.site, fr.services.email, fr.services.maintenance];
+const services = [
+  fr.services.site,
+  fr.services.email,
+  fr.services.maintenance,
+  fr.services.crm,
+  fr.services.ai,
+  fr.services.management,
+  fr.services.access,
+];
 
 export function HomePage() {
   return (

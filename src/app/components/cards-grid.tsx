@@ -23,6 +23,12 @@ export function CardsGrid({ compact = false }: { compact?: boolean }) {
               {content.items.map((item) => <li key={item}>{item}</li>)}
             </ul>
           )}
+          <div className="card-addons">
+            <p>{fr.services.addonLabel}</p>
+            <ul aria-label={`${fr.services.addonLabel} — ${content.name}`}>
+              {fr.services.addons.map((addon) => <li key={addon}>{addon}</li>)}
+            </ul>
+          </div>
           <WhatsAppLink className="text-link" message={fr.whatsapp.card.replace("{card}", content.name.toLowerCase())}>
             {content.cta}<span aria-hidden="true">↗</span>
           </WhatsAppLink>

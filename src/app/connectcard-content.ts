@@ -93,12 +93,32 @@ export const fr = {
   },
 
   services: {
-    title: "Services annexes",
-    site: { name: "Site web", text: "Vitrine ou complet." },
-    email: { name: "E-mail professionnel", text: "Des adresses à votre nom de domaine." },
-    maintenance: { name: "Maintenance", text: "Votre site et vos profils à jour." },
-    more: "Et bien d’autres services sur demande.",
+    title: "Des cartes, et tout un écosystème autour",
+    intro: "Choisissez les cartes seules, ou ajoutez les outils qui simplifient la gestion de votre organisation. Chaque option se configure selon vos besoins et votre matériel.",
+    site: { name: "Site web", text: "Un site vitrine ou complet, relié aux profils de vos cartes." },
+    email: { name: "E-mail professionnel", text: "Des adresses e-mail à votre nom de domaine pour votre équipe." },
+    maintenance: { name: "Maintenance et mise à jour", text: "Un accompagnement pour garder votre site et vos profils à jour." },
+    crm: { name: "Intégration CRM", text: "Reliez les profils et les contacts recueillis à votre CRM, selon les outils utilisés par votre équipe." },
+    ai: { name: "Agent IA", text: "Un assistant configuré pour répondre aux demandes courantes et orienter vos contacts selon votre activité." },
+    management: { name: "Gestion interne des cartes", text: "Centralisez les cartes, les profils et les statuts de vos collaborateurs ou membres depuis un espace de gestion." },
+    access: { name: "Contrôle d’accès", text: "Utilisez une carte professionnelle ou une carte de visite comme support d’accès, après validation de compatibilité avec vos lecteurs et votre système." },
+    delivery: {
+      title: "Deux façons de vous équiper",
+      individualTitle: "Vendre ou distribuer les cartes",
+      individualText: "Commandez les cartes pour votre équipe, vos membres ou vos clients. Chaque carte peut être remise individuellement avec son profil associé.",
+      platformTitle: "Gérer les cartes en interne",
+      platformText: "Pour une organisation, ajoutez un espace de gestion afin d’administrer les profils, les affectations et les statuts au même endroit. Le périmètre est défini avec vous.",
+    },
+    more: "Les services complémentaires sont des options : choisissez seulement ceux dont vous avez besoin. Disponibilité et compatibilité à confirmer lors du devis.",
     cta: "Demander un devis",
+    addonLabel: "Options complémentaires",
+    addons: ["Intégration CRM", "Agent IA", "Gestion interne", "Contrôle d’accès*"],
+    accessNote: "* Le contrôle d’accès est une option à valider selon le lecteur et l’installation en place.",
+  },
+
+  cardSales: {
+    addonTitle: "À ajouter à chaque type de carte",
+    addonText: "Les options se choisissent à la demande : votre carte peut rester simple ou s’intégrer à vos outils et à votre organisation.",
   },
 
   faq: {
