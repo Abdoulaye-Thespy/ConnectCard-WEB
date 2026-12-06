@@ -1,5 +1,5 @@
-import { ConnectCardHero } from './components/connectcard-hero'
+import { HomePage } from "./components/home-page";
 
-export default function Home() {
-  return <ConnectCardHero />
+export default function Page() {
+  return <HomePage />;
 }
