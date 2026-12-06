@@ -148,7 +148,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
 .services-intro { max-width: 650px; margin: 18px 0 0; color: var(--sage); font-size: 15px; line-height: 1.7; }
 .services-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
 .service-card { min-height: 250px; display: flex; flex-direction: column; align-items: flex-start; padding: 26px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
-.service-card-mark { margin-bottom: 26px; color: var(--gold); font-size: 18px; }
 .service-card h2 { margin: 0; font-size: 22px; font-weight: 550; letter-spacing: -.045em; }
 .service-card p { margin: 8px 0 20px; color: var(--sage); font-size: 14px; line-height: 1.65; }
 .service-card .text-link { margin-top: auto; font-size: 13px; }

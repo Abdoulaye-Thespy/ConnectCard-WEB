@@ -6,12 +6,10 @@ import { WhatsAppLink } from "./whatsapp-link";
 
 const services = [
   fr.services.management,
-  fr.services.email,
   fr.services.maintenance,
   fr.services.crm,
   fr.services.ai,
   fr.services.access,
-  fr.services.customFeatures,
 ];
 
 export function HomePage() {

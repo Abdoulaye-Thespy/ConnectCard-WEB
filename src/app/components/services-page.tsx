@@ -3,12 +3,10 @@ import { WhatsAppLink } from "./whatsapp-link";
 
 const services = [
   fr.services.management,
-  fr.services.email,
   fr.services.maintenance,
   fr.services.crm,
   fr.services.ai,
   fr.services.access,
-  fr.services.customFeatures,
 ];
 
 export function ServicesPage() {
@@ -22,7 +20,6 @@ export function ServicesPage() {
       <div className="services-grid">
         {services.map((service) => (
           <article className="service-card" key={service.name}>
-            <span className="service-card-mark" aria-hidden="true">↗</span>
             <h2>{service.name}</h2>
             <p>{service.text}</p>
             <WhatsAppLink className="text-link" message={fr.whatsapp.service.replace("{service}", service.name)}>
