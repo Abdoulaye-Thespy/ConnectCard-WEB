@@ -60,24 +60,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
 .button-secondary { background: transparent; }
 .button-secondary:hover { background: var(--surface); }
 
-.hero-media { position: relative; min-width: 0; min-height: 430px; display: flex; align-items: center; justify-content: center; overflow: hidden; margin: 0; padding: 32px; border: 1px solid var(--line); border-radius: 14px; background: var(--forest); box-shadow: 0 28px 64px color-mix(in srgb, var(--forest) 12%, transparent); isolation: isolate; }
-.hero-video, .hero-video-shade { position: absolute; inset: 0; width: 100%; height: 100%; }
-.hero-video { z-index: -2; object-fit: cover; }
-.hero-video-shade { z-index: -1; background: color-mix(in srgb, var(--forest) 60%, transparent); }
-.hero-identity-card { width: min(100%, 460px); display: grid; gap: 21px; padding: 23px; border: 1px solid color-mix(in srgb, var(--surface) 48%, transparent); border-radius: 12px; background: color-mix(in srgb, var(--surface) 94%, transparent); color: var(--forest); box-shadow: 0 22px 60px color-mix(in srgb, var(--forest) 30%, transparent); backdrop-filter: blur(12px); }
-.hero-card-heading, .hero-profile-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
-.hero-card-brand { font-size: 13px; font-weight: 650; letter-spacing: -.04em; }
-.demo-badge, .card-preview-status { display: inline-flex; align-items: center; width: fit-content; color: var(--forest); font-family: var(--font-geist-mono), monospace; font-size: 9px; line-height: 1.4; }
-.demo-badge { padding: 5px 8px; border: 1px solid var(--line); border-radius: 3px; }
-.hero-profile-row { justify-content: flex-start; align-items: flex-start; }
-.hero-profile-photo { width: 78px; height: 78px; flex: 0 0 auto; border-radius: 7px; object-fit: cover; }
-.hero-profile-details, .hero-card-bottom { display: grid; gap: 6px; }
-.hero-profile-details strong { font-size: 14px; line-height: 1.4; }
-.hero-profile-details span, .hero-card-bottom span { color: var(--sage); font-size: 11px; line-height: 1.5; }
-.hero-card-bottom { padding-top: 14px; border-top: 1px solid var(--line); }
-.hero-card-bottom p { margin: 0; font-size: 12px; line-height: 1.55; }
-.hero-video-caption { position: absolute; right: 17px; bottom: 12px; color: var(--surface); font-family: var(--font-geist-mono), monospace; font-size: 9px; letter-spacing: .08em; }
-@media (prefers-reduced-motion: reduce) { .hero-video { display: none; } }
+.hero-media { min-width: 0; min-height: 430px; overflow: hidden; margin: 0; border: 1px solid var(--line); border-radius: 14px; background: var(--forest); box-shadow: 0 28px 64px color-mix(in srgb, var(--forest) 8%, transparent); }
+.hero-video { display: block; width: 100%; height: 100%; min-height: 430px; object-fit: cover; }
 .scene-stage { position: relative; height: clamp(300px, 36vw, 430px); overflow: hidden; background: var(--surface); }
 .scene-canvas-layer { position: absolute; inset: 0; z-index: 1; }
 .scene-canvas-layer > div { width: 100% !important; height: 100% !important; }
@@ -126,14 +110,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
 .product-card h3 { margin: 0; font-size: 19px; font-weight: 570; letter-spacing: -.04em; }
 .price-label { color: var(--sage); font-family: var(--font-geist-mono), monospace; font-size: 10px; white-space: nowrap; }
 .product-card-for { margin: 8px 0 0; color: var(--sage); font-size: 13px; }
-.card-profile-preview { width: 100%; display: flex; align-items: flex-start; gap: 13px; margin-top: 17px; padding: 13px; border: 1px solid var(--line); border-radius: 7px; background: var(--paper); }
-.card-profile-photo { width: 64px; height: 64px; flex: 0 0 auto; border-radius: 5px; object-fit: cover; }
-.card-profile-copy { min-width: 0; display: grid; gap: 4px; }
-.card-preview-label { color: var(--sage); font-family: var(--font-geist-mono), monospace; font-size: 9px; line-height: 1.4; }
-.card-profile-copy strong { font-size: 11px; line-height: 1.4; }
-.card-preview-secondary { display: -webkit-box; overflow: hidden; color: var(--sage); font-size: 10px; line-height: 1.45; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
-.card-preview-status { margin-top: 2px; padding: 3px 5px; border: 1px solid var(--line); border-radius: 3px; }
-.home-hero .hero-copy h1 { font-size: clamp(40px, 4.4vw, 60px); }
 .feature-list { display: grid; gap: 7px; margin: 20px 0 24px; padding-left: 17px; color: color-mix(in srgb, var(--forest) 82%, transparent); font-size: 12px; line-height: 1.6; }
 .feature-list li::marker { color: var(--gold); }
 .product-card > .text-link { margin-top: auto; padding-top: 18px; }
@@ -211,9 +187,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
   .hero-copy h1 { max-width: 620px; font-size: clamp(43px, 10vw, 64px); }
   .hero-lead { margin-top: 17px; font-size: 14px; }
   .hero-actions { margin-top: 22px; }
-  .hero-media { min-height: 370px; padding: 18px; }
-  .hero-identity-card { gap: 16px; padding: 17px; }
-  .hero-profile-photo { width: 66px; height: 66px; }
+  .hero-media { min-height: 320px; }
+  .hero-video { min-height: 320px; }
   .scene-stage { height: 320px; }
   .scene-step-list { grid-template-columns: repeat(2, minmax(0, 1fr)); padding-inline: 10px; }
   .scene-step { padding: 9px; }
