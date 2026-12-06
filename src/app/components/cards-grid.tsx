@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { fr } from "../connectcard-content";
 import { WhatsAppLink } from "./whatsapp-link";
 
@@ -18,6 +19,15 @@ export function CardsGrid({ compact = false }: { compact?: boolean }) {
             <span className="price-label">{fr.cards.price}</span>
           </div>
           <p className="product-card-for">{content.for}</p>
+          <div className="card-profile-preview">
+            <Image className="card-profile-photo" src={fr.profile.photo} alt={fr.profile.photoAlt} width={72} height={72} unoptimized />
+            <div className="card-profile-copy">
+              <span className="card-preview-label">{content.previewLabel}</span>
+              <strong>{fr.profile.role}</strong>
+              <span className="card-preview-secondary">{fr.profile.aiRole}</span>
+              <span className="card-preview-status">{content.previewStatus}</span>
+            </div>
+          </div>
           {!compact && (
             <ul className="feature-list">
               {content.items.map((item) => <li key={item}>{item}</li>)}

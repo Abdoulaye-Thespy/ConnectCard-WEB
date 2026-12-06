@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { fr } from "../connectcard-content";
-import { CardExperience } from "./card-experience";
+import { HeroCardPreview } from "./hero-card-preview";
 import { CardsGrid } from "./cards-grid";
 import { WhatsAppLink } from "./whatsapp-link";
 
@@ -21,7 +21,7 @@ export function HomePage() {
             <Link className="button button-secondary" href="/cartes">{fr.hero.secondaryCta}</Link>
           </div>
         </div>
-        <CardExperience />
+        <HeroCardPreview />
       </section>
 
       <section className="home-cards section-block" aria-labelledby="home-cards-title">
