@@ -4,10 +4,16 @@
 export const fr = {
   meta: {
     title: "ConnectCard : cartes NFC de visite, professionnelles, de membre et scolaires",
-    description: "Cartes NFC, site web et e-mail professionnel pour votre organisation, au Cameroun.",
+    description: "Cartes NFC de visite, professionnelles, de membre et scolaires, au Cameroun. Approchez la carte d’un téléphone : le profil s’ouvre, se partage et se vérifie. Devis sur WhatsApp.",
     cardsTitle: "Cartes NFC ConnectCard",
+    cardsDescription: "Carte de visite, professionnelle, de membre ou scolaire : profil ouvert par NFC, vérification des membres et des élèves, mise à jour sans réimpression. Sur devis.",
     servicesTitle: "Services complémentaires ConnectCard",
+    servicesDescription: "Application web de gestion des cartes, maintenance, intégration CRM, agent IA, contrôle d’accès et fonctionnalités sur mesure autour de vos cartes NFC ConnectCard.",
     faqTitle: "Questions et contact | ConnectCard",
+    faqDescription: "Faut-il une application ? Peut-on modifier la carte après l’impression ? Comment vérifier un membre ou un élève ? Réponses et contact WhatsApp.",
+    keywords: ["carte NFC", "carte de visite NFC", "carte professionnelle", "carte de membre", "carte scolaire", "carte étudiante", "vérification de carte", "Cameroun", "ConnectCard"],
+    locale: "fr_CM",
+    ogImageAlt: "ConnectCard : cartes NFC de visite, professionnelles, de membre et scolaires",
   },
 
   nav: { brand: "ConnectCard", home: "Accueil", cards: "Cartes", services: "Services", faq: "Questions", cta: "Écrire sur WhatsApp" },
@@ -21,20 +27,24 @@ export const fr = {
   },
 
   hero: {
-    title: "Approchez la carte. Votre profil s’ouvre.",
-    lead: "Cartes de visite, professionnelles, de membre et scolaires, en NFC. Avec site web et e-mail pro.",
-    cta: "Écrire sur WhatsApp",
-    secondaryCta: "Voir les cartes",
+    title: "Approchez votre carte. Tout s’ouvre.",
+    lead: "Cartes de visite, professionnelles, de membre et scolaires, en NFC.",
+    cta: "Demander un devis sur WhatsApp",
+    secondaryCta: "Voir les types de carte",
     note: "Devis sur WhatsApp.",
   },
 
   profile: {
     videoChoicesLabel: "Choisir un type de carte à voir dans la vidéo",
+    previous: "Vidéo précédente",
+    next: "Vidéo suivante",
+    play: "Lire la vidéo",
+    pause: "Mettre la vidéo en pause",
     videos: [
-      { label: "Carte de visite", src: "/videos/connectcard-visite.mp4", ariaLabel: "Vidéo de démonstration de la carte de visite ConnectCard" },
-      { label: "Carte professionnelle", src: "/videos/connectcard-professionnelle.mp4", ariaLabel: "Vidéo de démonstration de la carte professionnelle ConnectCard" },
-      { label: "Carte de membre", src: "/videos/connectcard-membre.mp4", ariaLabel: "Vidéo de démonstration de la carte de membre ConnectCard" },
-      { label: "Carte étudiante", src: "/videos/connectcard-etudiante.mp4", ariaLabel: "Vidéo de démonstration de la carte étudiante ConnectCard" },
+      { label: "Carte de visite", src: "/videos/connectcard-visite.mp4", poster: "/videos/connectcard-visite.jpg", ariaLabel: "Démonstration : la carte de visite approchée d’un téléphone partage le profil, puis le contact est enregistré" },
+      { label: "Carte professionnelle", src: "/videos/connectcard-professionnelle.mp4", poster: "/videos/connectcard-professionnelle.jpg", ariaLabel: "Démonstration : la carte professionnelle partage le profil du collaborateur, puis la carte est vérifiée par l’entreprise" },
+      { label: "Carte de membre", src: "/videos/connectcard-membre.mp4", poster: "/videos/connectcard-membre.jpg", ariaLabel: "Démonstration : la carte de membre ouvre la fiche du membre, puis son statut est vérifié par l’organisation" },
+      { label: "Carte étudiante", src: "/videos/connectcard-etudiante.mp4", poster: "/videos/connectcard-etudiante.jpg", ariaLabel: "Démonstration : la carte étudiante ouvre la fiche de l’élève, puis son inscription est vérifiée par l’établissement" },
     ],
   },
 
@@ -47,7 +57,7 @@ export const fr = {
     { title: "Une carte, un profil", caption: "Toujours à jour." },
     { title: "Approchez-la du téléphone", caption: "Le profil s’ouvre tout de suite." },
     { title: "À votre image", caption: "Choisissez la couleur, voyez le résultat." },
-    { title: "Quatre cartes, quatre usages", caption: "Visite, professionnelle, membre, scolaire." },
+    { title: "Plusieurs usages, une seule carte", caption: "Visite, professionnelle, membre, scolaire." },
   ],
 
   customize: {
@@ -56,14 +66,14 @@ export const fr = {
     hint: "Faites glisser pour choisir.",
     options: [
       { label: "Vert profond", value: "#103c31" },
-      { label: "Ocre", value: "#c89a3b" },
+      { label: "Ocre", value: "#ba8437" },
       { label: "Papier", value: "#f2f0e7" },
       { label: "Ivoire", value: "#fffdf8" },
     ],
   },
 
   cards: {
-    title: "Quatre cartes, quatre usages",
+    title: "Un type de carte pour chaque usage",
     price: "Sur devis",
     visite: {
       name: "Carte de visite",
@@ -96,7 +106,6 @@ export const fr = {
     title: "Des cartes, et tout un écosystème autour",
     intro: "Choisissez les cartes seules, ou ajoutez les outils qui simplifient la gestion de votre organisation. Chaque option se configure selon vos besoins et votre matériel.",
     management: { name: "Application web de gestion des cartes", text: "Gérez en interne les cartes, profils, équipes et statuts depuis un espace central. L’application peut aussi accueillir le site web de votre organisation et relier les adresses e-mail professionnelles de votre équipe." },
-    email: { name: "E-mail professionnel", text: "Créez des adresses e-mail à votre nom de domaine pour votre équipe, avec une configuration adaptée à votre organisation." },
     maintenance: { name: "Maintenance et mise à jour", text: "Un accompagnement pour maintenir à jour l’application, le site web et les profils de vos cartes." },
     crm: { name: "Intégration CRM", text: "Reliez les profils et les contacts recueillis à votre CRM, selon les outils utilisés par votre équipe." },
     ai: { name: "Agent IA", text: "Un assistant configuré pour répondre aux demandes courantes et orienter vos contacts selon votre activité." },
@@ -139,7 +148,7 @@ export const fr = {
   },
 
   whatsapp: {
-    number: "",
+    number: "+237620224288",
     general: "Bonjour, je souhaite en savoir plus sur ConnectCard.",
     card: "Bonjour, je souhaite un devis pour la {card} de ConnectCard.",
     service: "Bonjour, je souhaite un devis pour ce service ConnectCard : {service}.",

@@ -4,7 +4,7 @@ import { CardsGrid } from "./cards-grid";
 export function CardsPage() {
   return (
     <main className="site-container content-page">
-      <header className="page-heading">
+      <header className="page-heading" data-reveal>
         <p className="eyebrow">{fr.nav.cards} · {fr.cards.price}</p>
         <h1 className="font-serif text-balance">{fr.cards.title}</h1>
       </header>

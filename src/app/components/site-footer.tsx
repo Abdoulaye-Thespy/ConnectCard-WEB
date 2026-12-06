@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BrandCube } from "./brand-cube";
 import { fr } from "../connectcard-content";
 import { WhatsAppLink } from "./whatsapp-link";
 
@@ -8,7 +9,7 @@ export function SiteFooter() {
       <div className="site-footer-inner">
         <div className="footer-brand">
           <Link className="brand-lockup" href="/">
-            <span className="brand-mark" aria-hidden="true"><i /><i /><i /></span>
+            <BrandCube />
             <span>{fr.nav.brand}</span>
           </Link>
           <p>{fr.footer.copyright}</p>

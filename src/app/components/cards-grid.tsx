@@ -10,9 +10,9 @@ const cards = [
 
 export function CardsGrid({ compact = false }: { compact?: boolean }) {
   return (
-    <div className={`cards-grid ${compact ? "cards-grid-compact" : ""}`}>
+    <div className={`cards-grid ${compact ? "cards-grid-compact" : ""}`} data-reveal-stagger>
       {cards.map(({ key, content }) => (
-        <article className={`product-card product-card-${key}`} key={key}>
+        <article className={`product-card product-card-${key}`} key={key} data-reveal>
           <div className="product-card-heading">
             <h3>{content.name}</h3>
             <span className="price-label">{fr.cards.price}</span>
@@ -30,7 +30,7 @@ export function CardsGrid({ compact = false }: { compact?: boolean }) {
             </ul>
           </div>
           <WhatsAppLink className="text-link" message={fr.whatsapp.card.replace("{card}", content.name.toLowerCase())}>
-            {content.cta}<span aria-hidden="true">↗</span>
+            {content.cta}<span aria-hidden="true">→</span>
           </WhatsAppLink>
         </article>
       ))}

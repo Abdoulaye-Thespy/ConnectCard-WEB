@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { BrandCube } from "./brand-cube";
 import { fr } from "../connectcard-content";
 import { WhatsAppLink } from "./whatsapp-link";
 
@@ -19,7 +20,7 @@ export function SiteHeader() {
     <header className="site-header">
       <div className="site-header-inner">
         <Link className="brand-lockup" href="/" aria-label={fr.nav.brand}>
-          <span className="brand-mark" aria-hidden="true"><i /><i /><i /></span>
+          <BrandCube />
           <span>{fr.nav.brand}</span>
         </Link>
         <nav className="header-nav" aria-label={fr.accessibility.mainNavigation}>
@@ -33,6 +34,7 @@ export function SiteHeader() {
           {fr.nav.cta}<span aria-hidden="true">↗</span>
         </WhatsAppLink>
       </div>
+      <span className="scroll-progress" aria-hidden="true" />
     </header>
   );
 }

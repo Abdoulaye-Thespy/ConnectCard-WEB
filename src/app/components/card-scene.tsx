@@ -61,7 +61,7 @@ function Phone({ name, role, saveLabel, smooth }: { name?: string; role?: string
         <meshStandardMaterial color="#103c31" roughness={0.4} />
       </RoundedBox>
       <mesh position={[0, 0, 0.07]}><planeGeometry args={[1.4, 2.9]} /><meshBasicMaterial color="#fffdf8" /></mesh>
-      <mesh position={[0, 0.7, 0.08]}><circleGeometry args={[0.28, 32]} /><meshBasicMaterial color="#c89a3b" /></mesh>
+      <mesh position={[0, 0.7, 0.08]}><circleGeometry args={[0.28, 32]} /><meshBasicMaterial color="#ba8437" /></mesh>
       <Text position={[0, 0.2, 0.08]} font={FONT} fontSize={0.14} color="#103c31">{name}</Text>
       <Text position={[0, 0, 0.08]} font={FONT} fontSize={0.09} color="#76867f">{role}</Text>
       {saveLabel && (
@@ -112,11 +112,11 @@ function Rig(p: Required<Pick<CardSceneProps, "color" | "step">> & CardSceneProp
       <group ref={cardOne}><Card color={p.color} name={p.name} role={p.role} company={p.company} smooth={p.smooth} /></group>
       <group ref={phone}><Phone name={p.name} role={p.role} saveLabel={p.saveLabel} smooth={p.smooth} /></group>
       <group ref={cardTwo}><Card color="#103c31" name={p.name} role={p.role} company={p.company} smooth={p.smooth} /></group>
-      <group ref={cardThree}><Card color="#c89a3b" name={p.name} role={p.role} company={p.company} smooth={p.smooth} /></group>
+      <group ref={cardThree}><Card color="#ba8437" name={p.name} role={p.role} company={p.company} smooth={p.smooth} /></group>
       <group ref={cardFour}><Card color="#f2f0e7" name={p.name} role={p.role} company={p.company} smooth={p.smooth} /></group>
       <mesh ref={ring} position={[0.7, 0, 0.5]}>
         <ringGeometry args={[0.9, 1, 48]} />
-        <meshBasicMaterial color="#FFC83D" transparent opacity={0} />
+        <meshBasicMaterial color="#ba8437" transparent opacity={0} />
       </mesh>
     </group>
   );
